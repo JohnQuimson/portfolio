@@ -1,0 +1,117 @@
+// Finte schermate dei progetti, da usare finché non ci sono gli screenshot veri.
+// Per sostituirle basta aggiungere "image" al progetto in src/data/projects.js.
+
+const pad = 'h-full w-full p-5 md:p-7 flex flex-col'
+
+function VR() {
+  return (
+    <div className={`${pad} justify-between border border-line bg-card-2`}>
+      <span className="text-[13px] text-dim">Classe 3B · Domanda 4 di 8 · visori 12/24 online</span>
+      <div className="flex h-[42%] items-end gap-3.5">
+        <div className="h-[42%] flex-1 bg-line" />
+        <div className="h-[88%] flex-1 bg-accent" />
+        <div className="h-[30%] flex-1 bg-line" />
+        <div className="h-[55%] flex-1 bg-line" />
+      </div>
+      <div className="flex justify-between text-[13px] text-muted">
+        <span>A</span>
+        <span className="text-paper">B ✓</span>
+        <span>C</span>
+        <span>D</span>
+      </div>
+    </div>
+  )
+}
+
+function Comanda() {
+  const rows = [
+    ['Uramaki salmone', '×4'],
+    ['Gyoza', '×2'],
+    ['Edamame', '×1'],
+  ]
+  return (
+    <div className={`${pad} justify-between bg-accent text-ink`}>
+      <div className="flex justify-between text-[13px]">
+        <span>Tavolo 12</span>
+        <span>Giro 3 · 4 persone</span>
+      </div>
+      <div className="flex flex-col gap-2.5 text-[21px] font-semibold">
+        {rows.map(([n, q], i) => (
+          <div key={n} className={`flex justify-between pb-2 ${i < rows.length - 1 ? 'border-b border-ink/30' : ''}`}>
+            <span>{n}</span>
+            <span>{q}</span>
+          </div>
+        ))}
+      </div>
+      <span className="self-start bg-ink px-4 py-2.5 text-[13px] text-paper">Invia ordine</span>
+    </div>
+  )
+}
+
+function Saba() {
+  return (
+    <div className={`${pad} justify-between bg-[#F4F2EE] text-[#141414]`}>
+      <span className="text-[13px] text-[#4A4843]">sabastudiotecnico.it</span>
+      <div className="text-[54px] font-extrabold leading-[0.9] tracking-[-0.05em] stretch-semi">
+        Saba<span className="text-[#FF8C8C]">.</span>
+        <br />
+        <span className="text-[30px] font-light tracking-[-0.02em]">studio tecnico</span>
+      </div>
+      <div className="grid h-[74px] grid-cols-[2fr_1fr] gap-2">
+        <div className="bg-[#D8D4CC]" />
+        <div className="grid gap-2">
+          <div className="bg-[#D8D4CC]" />
+          <div className="bg-[#D8D4CC]" />
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function TwoFA() {
+  const box = 'flex h-14 w-11 items-center justify-center text-[26px] font-semibold'
+  return (
+    <div className={`${pad} items-center justify-center gap-5 border border-line bg-card-2`}>
+      <span className="text-[13px] text-dim">Inserisci il codice dall'app</span>
+      <div className="flex gap-2">
+        {['4', '8', '2'].map((d) => (
+          <span key={d} className={`${box} border border-paper`}>
+            {d}
+          </span>
+        ))}
+        <span className={`${box} border border-accent text-accent`}>_</span>
+        <span className={`${box} border border-line-2`} />
+        <span className={`${box} border border-line-2`} />
+      </div>
+    </div>
+  )
+}
+
+function Peak() {
+  return (
+    <div className="relative flex h-full w-full flex-col justify-end overflow-hidden bg-[#1B2420] p-5 md:p-7">
+      <svg viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true" className="absolute inset-0 h-full w-full">
+        <path d="M0 240 L60 150 L95 175 L150 70 L190 120 L230 90 L290 160 L330 130 L400 200 L400 240Z" fill="#0E0E0F" />
+        <path d="M150 70 L166 92 L140 102Z" fill="#ECEAE5" />
+        <circle cx="150" cy="70" r="5" fill="#FF5B2E" />
+      </svg>
+      <div className="relative self-start bg-paper px-3.5 py-3 text-[13px] text-ink">Rocciamelone · 3538 m · offline</div>
+    </div>
+  )
+}
+
+function Monster() {
+  return (
+    <div className={`${pad} justify-between bg-[#C8F03C] text-ink`}>
+      <span className="text-[13px]">Just Volleyball · stagione 25/26</span>
+      <div className="flex items-baseline justify-between font-extrabold uppercase stretch-narrow">
+        <span className="text-[34px]">Omay</span>
+        <span className="text-[80px] leading-[0.8] tracking-[-0.04em] md:text-[124px]">7–4</span>
+        <span className="text-[34px]">John</span>
+      </div>
+      <span className="text-[13px]">Debito attuale: 3 Monster. Ci lavoro.</span>
+    </div>
+  )
+}
+
+export const shots = { vr: VR, comanda: Comanda, saba: Saba, twofa: TwoFA, peak: Peak, monster: Monster }
