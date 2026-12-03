@@ -1,4 +1,5 @@
-import { motion } from 'motion/react'
+import { useRef } from 'react'
+import { motion, useInView } from 'motion/react'
 import { shots } from './shots/Shots.jsx'
 import { kindColor } from '../data/projects.js'
 
@@ -8,6 +9,9 @@ const ease = [0.2, 0.8, 0.1, 1]
 export default function WorkCard({ project, skewX, scaleX, compact = false }) {
   const Shot = shots[project.shot]
   const Title = project.url ? 'a' : 'span'
+  // il bollino guarda l'immagine e non se stesso: crescendo usciva dallo schermo, si richiudeva e ripartiva a scatti
+  const shotRef = useRef(null)
+  const stamped = useInView(shotRef, { amount: 0.7 })
 
   return (
     <motion.article
@@ -22,7 +26,7 @@ export default function WorkCard({ project, skewX, scaleX, compact = false }) {
         <span className="text-dim">{project.year}</span>
       </div>
 
-      <div className="relative">
+      <div ref={shotRef} className="relative">
         <motion.div
           className={`overflow-hidden transition-[filter] duration-500 group-hover:brightness-110 ${compact ? 'h-[170px]' : 'h-[380px]'}`}
           style={{ skewX, scaleX, transformOrigin: '50% 100%' }}
@@ -37,10 +41,9 @@ export default function WorkCard({ project, skewX, scaleX, compact = false }) {
         {/* bollino che "timbra" la card quando entra tutta nello schermo */}
         <motion.span
           aria-hidden="true"
-          className={`stamp pointer-events-none absolute z-10 ${compact ? '-bottom-3 -right-1.5 text-lg' : '-bottom-4 -right-4 text-[30px]'}`}
+          className={`stamp pointer-events-none absolute z-10 whitespace-nowrap ${compact ? '-bottom-3 -right-1.5 text-lg' : '-bottom-4 -right-4 text-[30px]'}`}
           initial={{ scale: 0.3, opacity: 0, rotate: -5 }}
-          whileInView={{ scale: 1, opacity: 1, rotate: -5 }}
-          viewport={{ amount: 1 }}
+          animate={stamped ? { scale: 1, opacity: 1, rotate: -5 } : { scale: 0.3, opacity: 0, rotate: -5 }}
           transition={{ type: 'spring', stiffness: 420, damping: 13, opacity: { duration: 0.15 } }}
         >
           {project.stamp}

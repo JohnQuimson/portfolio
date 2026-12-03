@@ -8,7 +8,7 @@ export default function Contact() {
       <div className="mx-auto flex max-w-[1440px] flex-col gap-22 px-5 pb-10 pt-24 md:px-10 md:pt-36">
         <div className="flex flex-col gap-7">
           <a href={`mailto:${contacts.email}`} className="block">
-            <SectionTitle className="text-[clamp(48px,10.5vw,176px)] leading-[0.85]">
+            <SectionTitle className="text-[clamp(32px,10.5vw,176px)] leading-[0.85]">
               <GlitchText>Scrivimi</GlitchText>
               <span className="text-accent">.</span>
             </SectionTitle>

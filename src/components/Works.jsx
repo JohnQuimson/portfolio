@@ -25,8 +25,8 @@ function Intro({ className = '' }) {
 
 function NextCard({ className = '' }) {
   return (
-    <a href="#contatti" className={`flex shrink-0 flex-col justify-between border border-line p-8 ${className}`}>
-      <span className="text-[clamp(40px,4vw,58px)] font-extrabold uppercase leading-[0.9] tracking-[-0.05em] stretch-wide">
+    <a href="#contatti" className={`@container flex shrink-0 flex-col justify-between border border-line p-8 ${className}`}>
+      <span className="text-[clamp(24px,15cqi,58px)] font-extrabold uppercase leading-[0.9] tracking-[-0.05em] stretch-wide">
         Il vostro progetto?
       </span>
       <span className="text-[15px] text-accent">Parliamone →</span>

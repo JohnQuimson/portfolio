@@ -41,7 +41,7 @@ export default function Hero() {
 
       <motion.div className="relative" style={{ scale, y, opacity, transformOrigin: '0% 0%' }}>
         <p className="mb-5 text-[15px] text-accent">Full stack developer — Vue · React · Node · WordPress</p>
-        <h1 className="relative z-10 m-0 text-[clamp(64px,13.5vw,212px)] font-extrabold uppercase leading-[0.84] tracking-[-0.055em] stretch-wide">
+        <h1 className="relative z-10 m-0 text-[clamp(30px,13.5vw,212px)] font-extrabold uppercase leading-[0.84] tracking-[-0.055em] stretch-wide">
           <Line delay={0}>
             <GlitchText delay="1.1s">John</GlitchText>
           </Line>
