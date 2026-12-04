@@ -143,4 +143,31 @@ function Seven() {
   )
 }
 
-export const shots = { vr: VR, comanda: Comanda, saba: Saba, twofa: TwoFA, peak: Peak, monster: Monster, seven: Seven }
+function Immobiliare() {
+  const homes = [
+    ['Trilocale · Crocetta', '€ 289.000', 'bg-[#D8D4CC]'],
+    ['Bilocale · San Salvario', '€ 850/mese', 'bg-[#C9C4BA]'],
+    ['Attico · Centro', '€ 540.000', 'bg-[#BDB7AC]'],
+  ]
+  return (
+    <div className={`${pad} justify-between gap-4 bg-[#F4F2EE] text-[#141414]`}>
+      <div className="flex flex-wrap gap-2 text-[13px]">
+        <span className="bg-[#141414] px-3 py-1.5 text-[#F4F2EE]">Vendita</span>
+        <span className="border border-[#141414]/30 px-3 py-1.5">Affitto</span>
+        <span className="border border-[#141414]/30 px-3 py-1.5">Zona ▾</span>
+        <span className="border border-[#141414]/30 px-3 py-1.5">Prezzo ▾</span>
+      </div>
+      <div className="grid flex-1 grid-cols-3 gap-2.5">
+        {homes.map(([name, price, bg]) => (
+          <div key={name} className="flex flex-col gap-1.5">
+            <div className={`flex-1 ${bg}`} />
+            <span className="truncate text-[12px] text-[#4A4843]">{name}</span>
+            <span className="text-[15px] font-semibold">{price}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+export const shots = { vr: VR, comanda: Comanda, saba: Saba, twofa: TwoFA, peak: Peak, monster: Monster, seven: Seven, immobiliare: Immobiliare }

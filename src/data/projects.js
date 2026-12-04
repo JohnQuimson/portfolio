@@ -30,7 +30,7 @@ export const projects = [
     stack: ['Vue.js', 'Express.js', 'MySQL'],
     result: 'Restyling del vecchio sito',
     stamp: 'Chiavi in mano.',
-    shot: 'Immobiliare',
+    shot: 'immobiliare',
     featured: true,
   },
   {

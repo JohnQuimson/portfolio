@@ -33,8 +33,11 @@ export default function WorkCard({ project, skewX, scaleX, compact = false }) {
         >
           {project.image ? (
             <img src={project.image} alt={project.title} className="h-full w-full object-cover object-top" />
-          ) : (
+          ) : Shot ? (
             <Shot />
+          ) : (
+            // nome di "shot" sbagliato o mancante: riquadro vuoto invece di far crashare la pagina
+            <div className="h-full w-full border border-line bg-card-2" />
           )}
         </motion.div>
 
