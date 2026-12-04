@@ -114,4 +114,33 @@ function Monster() {
   )
 }
 
-export const shots = { vr: VR, comanda: Comanda, saba: Saba, twofa: TwoFA, peak: Peak, monster: Monster }
+function Seven() {
+  const players = [
+    ['John', 'online', true],
+    ['Omay', 'online', true],
+    ['Jomar', 'ieri', false],
+  ]
+  return (
+    <div className={`${pad} justify-between border border-line bg-card-2`}>
+      <div className="flex justify-between text-[13px] text-dim">
+        <span>Partita tra amici</span>
+        <span>3 giocatori</span>
+      </div>
+      <div className="flex items-end justify-between gap-6">
+        <span className="text-[110px] font-extrabold leading-[0.8] tracking-[-0.06em] text-accent stretch-wide md:text-[150px]">7</span>
+        <div className="flex flex-col gap-2 text-[15px]">
+          {players.map(([name, seen, on]) => (
+            <div key={name} className="flex items-center gap-2.5">
+              <span className={`h-2 w-2 rounded-full ${on ? 'bg-accent' : 'bg-line-2'}`} />
+              <span>{name}</span>
+              <span className="text-[13px] text-dim">{seen}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+      <span className="self-start bg-paper px-4 py-2.5 text-[13px] text-ink">Tocca a te →</span>
+    </div>
+  )
+}
+
+export const shots = { vr: VR, comanda: Comanda, saba: Saba, twofa: TwoFA, peak: Peak, monster: Monster, seven: Seven }

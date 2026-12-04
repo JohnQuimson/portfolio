@@ -1,8 +1,8 @@
-import { useRef } from 'react'
-import { motion, useScroll, useTransform } from 'motion/react'
-import GlitchText from './GlitchText.jsx'
+import { useRef } from 'react';
+import { motion, useScroll, useTransform } from 'motion/react';
+import GlitchText from './GlitchText.jsx';
 
-const ease = [0.2, 0.8, 0.1, 1]
+const ease = [0.2, 0.8, 0.1, 1];
 
 function Line({ children, delay }) {
   return (
@@ -16,16 +16,19 @@ function Line({ children, delay }) {
         {children}
       </motion.span>
     </span>
-  )
+  );
 }
 
 export default function Hero() {
-  const ref = useRef(null)
+  const ref = useRef(null);
   // quando si esce dall'hero il nome si rimpicciolisce e sfuma
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
-  const scale = useTransform(scrollYProgress, [0, 1], [1, 0.92])
-  const y = useTransform(scrollYProgress, [0, 1], [0, -40])
-  const opacity = useTransform(scrollYProgress, [0, 1], [1, 0.15])
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ['start start', 'end start'],
+  });
+  const scale = useTransform(scrollYProgress, [0, 1], [1, 0.92]);
+  const y = useTransform(scrollYProgress, [0, 1], [0, -40]);
+  const opacity = useTransform(scrollYProgress, [0, 1], [1, 0.15]);
 
   return (
     <section
@@ -35,15 +38,18 @@ export default function Hero() {
     >
       <div>
         <span className="inline-block bg-paper px-3.5 py-2.5 text-[13px] font-medium text-ink">
-          Disponibile → ibrido o remoto
+          Disponibile → Sede, ma preferibile ibrido o remoto
         </span>
       </div>
 
-      <motion.div className="relative" style={{ scale, y, opacity, transformOrigin: '0% 0%' }}>
-        <p className="mb-5 text-[15px] text-accent">Full stack developer — Vue · React · Node · WordPress</p>
+      <motion.div
+        className="relative"
+        style={{ scale, y, opacity, transformOrigin: '0% 0%' }}
+      >
+        <p className="mb-5 text-[15px] text-accent">Full stack web developer</p>
         <h1 className="relative z-10 m-0 text-[clamp(30px,13.5vw,212px)] font-extrabold uppercase leading-[0.84] tracking-[-0.055em] stretch-wide">
           <Line delay={0}>
-            <GlitchText delay="1.1s">John</GlitchText>
+            <GlitchText delay="1.1s">John H.</GlitchText>
           </Line>
           <Line delay={0.12}>
             <GlitchText delay="1.16s">Quimson</GlitchText>
@@ -62,18 +68,27 @@ export default function Hero() {
             alt="John Quimson"
             className="block aspect-[5/3] w-full object-cover object-[50%_30%] shadow-[0_24px_60px_rgba(0,0,0,.55)]"
             animate={{ y: [0, -12, 0], rotate: [0, 1.5, 0] }}
-            transition={{ duration: 7, repeat: Infinity, ease: 'easeInOut', delay: 1.4 }}
+            transition={{
+              duration: 7,
+              repeat: Infinity,
+              ease: 'easeInOut',
+              delay: 1.4,
+            }}
           />
         </motion.div>
       </motion.div>
 
       <div className="relative flex flex-wrap items-end justify-between gap-8">
         <p className="m-0 max-w-[540px] text-[22px] leading-[1.4] text-muted">
-          Due anni in azienda a costruire <span className="text-paper">dashboard e siti</span>, più progetti miei fuori
-          orario. Cerco un team dove crescere e spedire codice vero.
+          <span className="text-paper">Due anni da full stack</span> tra Vue,
+          React, Laravel e Node. Cerco un team dove crescere, a Torino, ibrido o
+          da remoto.
         </p>
         <div className="flex flex-wrap gap-3 text-[15px] font-medium">
-          <a href="#lavori" className="flex min-h-11 items-center bg-accent px-5 py-4 text-ink">
+          <a
+            href="#lavori"
+            className="flex min-h-11 items-center bg-accent px-5 py-4 text-ink"
+          >
             Vedi i lavori ↓
           </a>
           <a
@@ -85,5 +100,5 @@ export default function Hero() {
         </div>
       </div>
     </section>
-  )
+  );
 }

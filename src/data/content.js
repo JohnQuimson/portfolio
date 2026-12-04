@@ -8,34 +8,34 @@ export const contacts = {
 };
 
 export const manifesto =
-  'Costruisco interfacce che si usano davvero: dashboard in Vue, siti WordPress che i clienti aggiornano da soli e app per problemi veri — anche piccoli, tipo chi deve quante Monster a chi.';
+  'Le cose fatte bene non le noti: risolvono un problema e spariscono. Mi piace costruire così, partendo dalle piccole seccature di ogni giorno.';
 
 export const skills = [
   {
     title: 'Interfacce',
     items: [
-      ['Vue.js', 'ogni giorno', true],
-      ['React · Next.js', 'progetti'],
-      ['Tailwind · CSS', 'ogni giorno', true],
-      ['JavaScript · TypeScript', '[LIVELLO]'],
+      ['Vue.js', '', true],
+      ['React · Next.js', ''],
+      ['Tailwind · CSS', '', true],
+      ['JavaScript · TypeScript', ''],
     ],
   },
   {
     title: 'API e dati',
     items: [
-      ['Node · Express.js', 'ogni giorno', true],
-      ['FastAPI · Python', 'progetti'],
-      ['Supabase · SQL', 'progetti'],
-      ['PHP · autenticazione 2FA', 'progetti'],
+      ['Node · Express.js', '', true],
+      ['FastAPI · Python', ''],
+      ['Supabase · SQL', ''],
+      ['PHP', ''],
     ],
   },
   {
-    title: 'Siti per clienti',
+    title: 'Web e CMS',
     items: [
-      ['WordPress · Elementor Pro', 'ogni giorno', true],
+      ['WordPress · Elementor Pro', '', true],
       ['Prismic', 'lavoro'],
-      ['SEO tecnica · restyling', 'progetti'],
-      ['Git · Vercel · Hostinger', 'deploy'],
+      ['SEO tecnica · restyling', ''],
+      ['Git · Vercel · Hostinger', ''],
     ],
   },
 ];
@@ -47,7 +47,7 @@ export const currentJob = {
   points: [
     'Dashboard per un percorso didattico con visori Meta Quest: video, quiz e risultati degli studenti',
     "Siti WordPress ed Elementor Pro per i clienti dell'agenzia",
-    '[UN ALTRO RISULTATO CONCRETO]',
+    'Dashboard per la gestione delle licenze: attivazioni, scadenze e clienti in un unico posto',
   ],
   stack: ['Vue.js', 'Express.js', 'WordPress', 'Elementor Pro'],
 };
@@ -55,9 +55,9 @@ export const currentJob = {
 export const pastJob = {
   kind: 'Esperienza',
   period: 'lug — set 2024',
-  title: 'Sviluppatore',
+  title: 'Sviluppatore Web Full-stack',
   org: 'FITEC srl',
-  text: '[COSA FACEVI]',
+  text: 'Applicazioni web con funzionalità di intelligenza artificiale, più supporto e manutenzione di progetti esistenti.',
 };
 
 export const education = [
@@ -65,18 +65,18 @@ export const education = [
     period: '2024',
     title: 'Corso React',
     org: 'Experis Academy',
-    text: '[PROGETTO FINALE]',
+    text: '240 ore',
     wide: false,
   },
   {
     period: '2023 — 24',
     title: 'Corso full stack',
     org: 'Boolean',
-    text: '[STACK, PROGETTO FINALE]',
+    text: '700 ore',
     wide: true,
   },
   {
-    period: '[ANNI]',
+    period: '2021',
     title: 'Ingegneria Informatica',
     org: 'Politecnico di Torino',
     text: 'Percorso non concluso.',
@@ -87,17 +87,17 @@ export const education = [
 export const passions = [
   {
     title: 'Basket',
-    text: 'Gioco con i Fighters Trilogy. Divisa bianca davanti, rossa dietro.',
+    text: 'Più di dieci anni da agonista: allenamenti, partite e un sacco di lavoro di squadra.',
     tone: 'light',
   },
   {
     title: 'Pallavolo',
-    text: '1v1, 2v2, 3v3 da Just Volleyball. Si gioca per una Monster: da lì è nato un progetto.',
+    text: 'Un anno di pallavolo: ho imparato che il punto più bello è quello costruito da tutti.',
     tone: 'accent',
   },
   {
     title: 'Montagna',
-    text: "Sentieri a massimo un'ora da Torino, meglio con un ponticello su un ruscello e una meta in cima.",
+    text: 'È il posto dove mi sento più vivo. Fiato corto, gambe che bruciano e una vista che ripaga tutto.',
     tone: 'green',
   },
 ];
