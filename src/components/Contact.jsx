@@ -27,14 +27,25 @@ export default function Contact() {
               >
                 Invia una mail
               </a>
+              <a
+                href={`tel:${contacts.phone.replace(/\s/g, '')}`}
+                className="flex min-h-11 items-center border border-paper px-5 py-4 transition-colors hover:bg-paper hover:text-ink"
+              >
+                Chiamami
+              </a>
             </div>
           </div>
         </div>
 
         <div className="flex flex-col gap-3 border-t border-line pt-6 text-sm text-muted sm:flex-row sm:justify-between">
-          <a href={`mailto:${contacts.email}`} className="hover:text-accent">
-            {contacts.email}
-          </a>
+          <div className="flex flex-col gap-3 sm:flex-row sm:gap-7">
+            <a href={`mailto:${contacts.email}`} className="hover:text-accent">
+              {contacts.email}
+            </a>
+            <a href={`tel:${contacts.phone.replace(/\s/g, '')}`} className="hover:text-accent">
+              {contacts.phone}
+            </a>
+          </div>
           <div className="flex gap-7">
             <a href={contacts.github} className="hover:text-accent">
               GitHub ↗

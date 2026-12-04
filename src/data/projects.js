@@ -31,6 +31,7 @@ export const projects = [
     result: 'Restyling del vecchio sito',
     stamp: 'Chiavi in mano.',
     shot: 'immobiliare',
+    image: '/projects/immobiliare.jpg',
     featured: true,
   },
   {
@@ -45,6 +46,7 @@ export const projects = [
     result: 'Login a due fattori + approvazione admin',
     stamp: 'Blindato.',
     shot: 'twofa',
+    image: '/projects/area-2fa.jpg',
   },
   {
     id: 'sette-online',

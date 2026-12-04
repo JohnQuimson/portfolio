@@ -45,7 +45,7 @@ function NextCard({ className = '' }) {
       className={`@container flex shrink-0 flex-col justify-between gap-10 border border-line p-8 ${className}`}
     >
       <div className="flex flex-col gap-4">
-        <span className="text-[clamp(24px,15cqi,58px)] font-extrabold uppercase leading-[0.9] tracking-[-0.05em] stretch-wide">
+        <span className="text-[clamp(20px,12.5cqi,58px)] font-extrabold uppercase leading-[0.9] tracking-[-0.05em] stretch-wide">
           Il vostro progetto?
         </span>
         <span className="text-[15px] text-accent">Parliamone →</span>

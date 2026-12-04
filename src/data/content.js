@@ -1,6 +1,7 @@
 // Testi e dati delle altre sezioni. Le parti tra [parentesi quadre] sono da completare.
 
 export const contacts = {
+  phone: '+39 320 149 8436',
   email: 'john.quimson777@gmail.com', // [DA CAMBIARE] l'indirizzo che vuoi mostrare ai recruiter
   cv: '#', // es. '/cv-john-quimson.pdf' dopo averlo messo in /public
   github: 'https://github.com/JohnQuimson',
@@ -33,7 +34,7 @@ export const skills = [
     title: 'Web e CMS',
     items: [
       ['WordPress · Elementor Pro', '', true],
-      ['Prismic', 'lavoro'],
+      ['Prismic', ''],
       ['SEO tecnica · restyling', ''],
       ['Git · Vercel · Hostinger', ''],
     ],
