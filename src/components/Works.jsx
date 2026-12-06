@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import GlitchText from './GlitchText.jsx';
 import {
   motion,
   useScroll,
@@ -9,7 +10,6 @@ import {
 import { projects } from '../data/projects.js'
 import { contacts } from '../data/content.js';
 import WorkCard from './WorkCard.jsx';
-import GlitchText from './GlitchText.jsx';
 import { TopoLayer } from './TopoBackground.jsx';
 import useMediaQuery from '../hooks/useMediaQuery.js';
 
@@ -55,7 +55,7 @@ function NextCard({ className = '' }) {
           <li key={label} className="border-t border-line">
             <a
               href={href}
-              {...(href.startsWith('http') ? { target: '_blank', rel: 'noreferrer' } : {})}
+              {...(href.startsWith('http') || href.endsWith('.pdf') ? { target: '_blank', rel: 'noreferrer' } : {})}
               className="flex min-h-11 items-center justify-between gap-4 py-2.5 transition-colors hover:text-accent"
             >
               <span className="text-[13px] text-dim">{label}</span>

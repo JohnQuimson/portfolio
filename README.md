@@ -23,14 +23,13 @@ Poi apri l'indirizzo che compare nel terminale (di solito http://localhost:5173)
 ```
 src/
   App.jsx                 layout + scorrimento morbido (Lenis)
-  index.css               colori, font, glitch, cursore, bollini
+  index.css               colori, font, cursore
   data/                   contenuti (lavori, percorso, competenze, mappa topografica)
   components/
     Nav, Hero, Manifesto, Works, Skills, Journey, Passions, Contact
-    WorkCard              card di un lavoro (bollino + deformazione allo scroll)
+    WorkCard              card di un lavoro (deformazione allo scroll)
     shots/Shots.jsx       finte schermate dei progetti
     TopoBackground        curve di livello su tutta la pagina
-    GlitchText            titoli con effetto glitch
     PeakCursor            cursore a forma di vetta
 ```
 

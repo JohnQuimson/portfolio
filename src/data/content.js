@@ -3,7 +3,7 @@
 export const contacts = {
   phone: '+39 320 149 8436',
   email: 'john.quimson777@gmail.com', // [DA CAMBIARE] l'indirizzo che vuoi mostrare ai recruiter
-  cv: '#', // es. '/cv-john-quimson.pdf' dopo averlo messo in /public
+  cv: '/cv-john-quimson.pdf', // il PDF sta in /public: per aggiornarlo basta sostituire il file
   github: 'https://github.com/JohnQuimson',
   linkedin: 'https://www.linkedin.com/in/john-henric-quimson-973827280/',
 };

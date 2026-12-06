@@ -1,6 +1,6 @@
 import { motion } from 'motion/react'
-import { passions } from '../data/content.js'
 import GlitchText from './GlitchText.jsx'
+import { passions } from '../data/content.js'
 import { Reveal, SectionTitle } from './Reveal.jsx'
 
 const tones = {

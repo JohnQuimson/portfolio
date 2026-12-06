@@ -1,23 +1,8 @@
 import { useRef } from 'react';
-import { motion, useScroll, useTransform } from 'motion/react';
 import GlitchText from './GlitchText.jsx';
+import { motion, useScroll, useTransform } from 'motion/react';
 
 const ease = [0.2, 0.8, 0.1, 1];
-
-function Line({ children, delay }) {
-  return (
-    <span className="block overflow-hidden">
-      <motion.span
-        className="block"
-        initial={{ y: '108%' }}
-        animate={{ y: 0 }}
-        transition={{ duration: 1.1, ease, delay }}
-      >
-        {children}
-      </motion.span>
-    </span>
-  );
-}
 
 export default function Hero() {
   const ref = useRef(null);
@@ -48,12 +33,12 @@ export default function Hero() {
       >
         <p className="mb-5 text-[15px] text-accent">Full stack web developer</p>
         <h1 className="relative z-10 m-0 text-[clamp(30px,13.5vw,212px)] font-extrabold uppercase leading-[0.84] tracking-[-0.055em] stretch-wide">
-          <Line delay={0}>
+          <span className="block">
             <GlitchText delay="1.1s">John H.</GlitchText>
-          </Line>
-          <Line delay={0.12}>
+          </span>
+          <span className="block">
             <GlitchText delay="1.16s">Quimson</GlitchText>
-          </Line>
+          </span>
         </h1>
 
         {/* foto: appoggiata sotto il cognome su desktop, sotto il nome su schermi più piccoli */}

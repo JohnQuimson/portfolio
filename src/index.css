@@ -101,19 +101,6 @@
   80%, 100% { opacity: 0; clip-path: inset(0 0 100%); translate: 0; }
 }
 
-/* ---------- Bollino timbrato sulle card dei lavori ---------- */
-.stamp {
-  background: var(--color-accent);
-  color: var(--color-ink);
-  font-weight: 800;
-  font-stretch: 112%;
-  line-height: 1;
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
-  padding: 0.3em 0.5em 0.24em;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
-}
-
 /* ---------- Cursore a forma di vetta ---------- */
 html.has-cursor,
 html.has-cursor * {

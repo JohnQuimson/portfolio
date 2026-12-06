@@ -18,7 +18,7 @@ export default function Contact() {
               Cerco un ruolo full stack, ibrido o da remoto (in sede se a Torino). Rispondo entro un giorno.
             </p>
             <div className="flex flex-wrap gap-3 text-[15px] font-medium">
-              <a href={contacts.cv} className="flex min-h-11 items-center bg-accent px-5 py-4 text-ink">
+              <a href={contacts.cv} target="_blank" rel="noreferrer" className="flex min-h-11 items-center bg-accent px-5 py-4 text-ink">
                 Scarica CV ↓
               </a>
               <a

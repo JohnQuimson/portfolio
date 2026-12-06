@@ -19,23 +19,11 @@ export function Reveal({ as = 'div', delay = 0, className = '', children, ...res
   )
 }
 
-// Titolo di sezione che si scopre dall'alto
+// Titolo di sezione
 export function SectionTitle({ className = '', children }) {
   return (
-    <motion.h2
-      initial="hidden"
-      whileInView="shown"
-      viewport={{ once: true, amount: 0.4 }}
-      className={`m-0 font-extrabold uppercase leading-[0.88] tracking-[-0.05em] stretch-wide ${className}`}
-    >
-      {/* il ritaglio sta su uno span interno: se fosse sull'h2, il browser lo considererebbe invisibile e l'animazione non partirebbe mai */}
-      <motion.span
-        className="block"
-        variants={{ hidden: { clipPath: 'inset(0 0 100% 0)' }, shown: { clipPath: 'inset(0 0 0% 0)' } }}
-        transition={{ duration: 0.9, ease }}
-      >
-        {children}
-      </motion.span>
-    </motion.h2>
+    <h2 className={`m-0 font-extrabold uppercase leading-[0.88] tracking-[-0.05em] stretch-wide ${className}`}>
+      {children}
+    </h2>
   )
 }

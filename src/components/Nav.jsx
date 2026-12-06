@@ -25,7 +25,7 @@ export default function Nav() {
           ))}
         </div>
         <a
-          href={contacts.cv}
+          href={contacts.cv} target="_blank" rel="noreferrer"
           className="flex min-h-11 items-center border border-paper px-4 transition-colors hover:bg-paper hover:text-ink"
         >
           Scarica CV ↓

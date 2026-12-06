@@ -31,7 +31,7 @@ export default function Journey() {
             <GlitchText>Percorso</GlitchText>
           </SectionTitle>
           <a
-            href={contacts.cv}
+            href={contacts.cv} target="_blank" rel="noreferrer"
             className="flex min-h-11 items-center border border-paper px-5 py-4 text-[15px] transition-colors hover:bg-paper hover:text-ink"
           >
             CV completo (PDF) ↓
